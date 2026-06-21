@@ -1,0 +1,4 @@
+Segment,Size,Accuracy,Precision,Recall,F1-Score
+📊 Standard Customers,209,0.714,0.000,0.000,0.000
+📊 Standard Customers,161,0.714,0.000,0.000,0.000
+📊 Standard Customers,110,0.727,0.250,0.143,0.182
